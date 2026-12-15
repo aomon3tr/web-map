@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>日本</title>
+  <title>上伊那ぼたん</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.18.0/dist/maplibre-gl.css">
   <style>
     html, body, #map {
@@ -11,24 +11,736 @@
       height: 100%;
       width: 100%;
     }
+
+    body {
+      font-family: "Segoe UI", "Yu Gothic UI", "Hiragino Sans", sans-serif;
+      color: #2c2622;
+    }
+
+    #panel {
+      position: absolute;
+      z-index: 1;
+      top: 12px;
+      left: 12px;
+      box-sizing: border-box;
+      width: min(280px, calc(100vw - 72px));
+      max-height: calc(100% - 24px);
+      overflow: auto;
+      padding: 14px 12px 12px;
+      border-radius: 14px;
+      background: rgba(255, 252, 248, 0.96);
+      box-shadow: 0 8px 28px rgba(40, 30, 20, 0.16);
+    }
+
+    #panel h1 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .panel-hint {
+      margin: 0 0 10px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #6d645c;
+    }
+
+    #place-buttons {
+      display: grid;
+      gap: 6px;
+    }
+
+    #panel button {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #e4d9ce;
+      border-radius: 10px;
+      background: #fff;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #panel button:hover {
+      background: #f1f8f2;
+    }
+
+    #panel button:focus-visible {
+      outline: 2px solid #2e7d32;
+      outline-offset: 2px;
+    }
+
+    #panel button.is-active {
+      background: #e7f5ea;
+      border-color: #a5d6a7;
+    }
+
+    .place-name {
+      display: block;
+      font-weight: 650;
+    }
+
+    .place-work {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      font-size: 12px;
+      color: #6d645c;
+    }
+
+    .category-swatch {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex: 0 0 9px;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9);
+    }
+
+    #legend {
+      margin: 0 0 10px;
+      padding: 0;
+      border: 0;
+    }
+
+    #legend legend {
+      padding: 0;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    #legend ul {
+      display: grid;
+      gap: 6px;
+      margin: 6px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #legend li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      line-height: 1.3;
+      color: #6d645c;
+    }
+
+    #episode-filter {
+      margin: 0 0 10px;
+      padding: 0;
+      border: 0;
+    }
+
+    #episode-filter legend {
+      padding: 0;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    #episode-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 6px;
+    }
+
+    #episode-buttons button {
+      width: auto;
+      padding: 4px 8px;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    #reset-view {
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 650;
+    }
+
+    .maplibregl-popup-content {
+      padding: 12px 14px 14px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(40, 30, 20, 0.16);
+    }
+
+    .spot-popup h2 {
+      margin: 0 22px 10px 0;
+      font-size: 16px;
+      line-height: 1.35;
+    }
+
+    .spot-popup dl {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 7px 12px;
+      margin: 0;
+    }
+
+    .spot-popup dt {
+      font-size: 12px;
+      line-height: 1.45;
+      color: #7a7068;
+    }
+
+    .spot-popup dd {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+
+    .spot-popup a {
+      color: #1b5e20;
+    }
   </style>
 </head>
 <body>
   <div id="map"></div>
+  <aside id="panel">
+    <h1>場所へ移動</h1>
+    <p class="panel-hint">ボタンでその場所まで移動します。点・線・面をクリックすると、ファイルに入っている項目が出ます。色は聖地の種類を5つにまとめています。話数を選ぶと、その話の場所だけ残ります。</p>
+    <fieldset id="episode-filter">
+      <legend>話数で抽出</legend>
+      <div id="episode-buttons"></div>
+    </fieldset>
+    <fieldset id="legend">
+      <legend>聖地の種類</legend>
+      <ul id="legend-items"></ul>
+    </fieldset>
+    <div id="place-buttons"></div>
+    <button type="button" id="reset-view">全体に戻る</button>
+  </aside>
   <script type="module">
     import * as maplibregl from "https://unpkg.com/maplibre-gl@6.18.0/dist/maplibre-gl.mjs";
+
+    const dataUrl = new URL("./5回課題 (1).geojson", window.location.href);
+
+    const fieldLabels = {
+      scene: "場面",
+      category: "種別",
+      address: "住所",
+      operator: "運営",
+      note: "補足",
+      source: "出典",
+      source_url: "出典URL",
+      source_url_2: "出典URL2",
+      source_url_3: "出典URL3",
+      osm_id: "OSM ID"
+    };
+    const fieldOrder = [
+      "scene", "address", "category", "operator", "note",
+      "source", "source_url", "source_url_2", "source_url_3", "osm_id"
+    ];
+    const categoryLabels = {
+      park: "公園",
+      park_grounds: "公園の敷地",
+      railway_station: "駅",
+      railway_station_exit: "駅出口",
+      onsen: "温泉",
+      shrine: "神社",
+      shrine_grounds: "境内",
+      sake_shop: "酒店",
+      bar: "バー",
+      bar_hostel: "バー・ホステル",
+      shop_bar: "店",
+      cave: "鍾乳洞",
+      mountain: "山",
+      shop: "店",
+      scenic: "景観",
+      ropeway: "ロープウェイ",
+      ropeway_station: "ロープウェイ駅",
+      landmark: "名所",
+      shopping_street: "商店街",
+      cafe: "カフェ",
+      commercial: "商業施設",
+      temple: "寺",
+      historic_building: "歴史的建造物",
+      building_grounds: "敷地",
+      bookstore: "書店",
+      planetarium: "プラネタリウム",
+      sento: "銭湯",
+      bridge: "橋",
+      coast: "海岸",
+      vending: "自販機",
+      walking_route: "道"
+    };
+    const categoryGroups = [
+      {
+        label: "神社・寺",
+        color: "#c62828",
+        categories: ["shrine", "shrine_grounds", "temple"]
+      },
+      {
+        label: "公園・自然",
+        color: "#2e7d32",
+        categories: ["park", "park_grounds", "mountain", "scenic", "cave", "coast"]
+      },
+      {
+        label: "駅・道",
+        color: "#1565c0",
+        categories: ["railway_station", "railway_station_exit", "ropeway", "ropeway_station", "bridge", "walking_route"]
+      },
+      {
+        label: "店・飲食",
+        color: "#ef6c00",
+        categories: ["shop", "sake_shop", "shop_bar", "cafe", "bar", "bar_hostel", "shopping_street", "commercial", "bookstore", "onsen", "sento", "vending"]
+      },
+      {
+        label: "建物・名所",
+        color: "#6a1b9a",
+        categories: ["landmark", "historic_building", "building_grounds", "planetarium"]
+      }
+    ];
+    const categoryColors = Object.fromEntries(
+      categoryGroups.flatMap((group) => group.categories.map((category) => [category, group.color]))
+    );
+    const fallbackColor = "#546e7a";
+
+    function colorForCategory(category) {
+      return categoryColors[category] || fallbackColor;
+    }
+
+    function colorByCategory() {
+      const stops = [];
+      for (const [category, color] of Object.entries(categoryColors)) {
+        stops.push(category, color);
+      }
+      return ["match", ["get", "category"], ...stops, fallbackColor];
+    }
 
     const map = new maplibregl.Map({
       container: "map",
       style: "https://tiles.openfreemap.org/styles/positron",
-      bounds: [
-        [127.6, 26.0],
-        [145.8, 45.6]
-      ],
-      fitBoundsOptions: { padding: 32 }
+      center: [139.3, 35.9],
+      zoom: 8,
+      locale: {
+        "NavigationControl.ZoomIn": "拡大",
+        "NavigationControl.ZoomOut": "縮小",
+        "NavigationControl.ResetBearing": "北を上に戻す",
+        "GeolocateControl.FindMyLocation": "現在地",
+        "GeolocateControl.LocationNotAvailable": "現在地を取得できません",
+        "FullscreenControl.Enter": "全画面",
+        "FullscreenControl.Exit": "全画面を終了",
+        "Popup.Close": "閉じる",
+        "ScaleControl.Meters": "m",
+        "ScaleControl.Kilometers": "km"
+      }
     });
 
+    globalThis.map = map;
     map.addControl(new maplibregl.NavigationControl(), "top-right");
+    map.addControl(new maplibregl.GeolocateControl({
+      positionOptions: { enableHighAccuracy: true },
+      trackUserLocation: true,
+      showAccuracyCircle: true,
+      showUserLocation: true
+    }), "top-right");
+    map.addControl(new maplibregl.FullscreenControl({ container: document.body }), "top-right");
+    map.addControl(new maplibregl.ScaleControl({
+      maxWidth: 120,
+      unit: "metric"
+    }), "bottom-left");
+
+    const placeButtons = document.getElementById("place-buttons");
+    const overlayLayerIds = [
+      "spots-fill", "spots-outline", "spots-line", "spots-circle",
+      "spots-label-point", "spots-label-line", "spots-label-polygon"
+    ];
+    const layerGeomFilters = {
+      "spots-fill": ["==", ["geometry-type"], "Polygon"],
+      "spots-outline": ["==", ["geometry-type"], "Polygon"],
+      "spots-line": ["==", ["geometry-type"], "LineString"],
+      "spots-circle": ["==", ["geometry-type"], "Point"],
+      "spots-label-point": ["==", ["geometry-type"], "Point"],
+      "spots-label-line": ["==", ["geometry-type"], "LineString"],
+      "spots-label-polygon": ["==", ["geometry-type"], "Polygon"]
+    };
+    let overviewBounds = null;
+    let allFeatures = [];
+    let selectedEpisode = "all";
+
+    function eachPosition(geometry, visit) {
+      const walk = (coords) => {
+        if (typeof coords[0] === "number") visit(coords);
+        else coords.forEach(walk);
+      };
+      walk(geometry.coordinates);
+    }
+
+    function boundsOf(features) {
+      let minX = Infinity;
+      let minY = Infinity;
+      let maxX = -Infinity;
+      let maxY = -Infinity;
+      for (const feature of features) {
+        eachPosition(feature.geometry, ([lng, lat]) => {
+          minX = Math.min(minX, lng);
+          minY = Math.min(minY, lat);
+          maxX = Math.max(maxX, lng);
+          maxY = Math.max(maxY, lat);
+        });
+      }
+      return [[minX, minY], [maxX, maxY]];
+    }
+
+    function flyToFeature(feature) {
+      if (feature.geometry.type === "Point") {
+        const zoom = feature.properties.category === "mountain" ? 12 : 16;
+        map.flyTo({
+          center: feature.geometry.coordinates,
+          zoom,
+          essential: true
+        });
+        return;
+      }
+      map.fitBounds(boundsOf([feature]), {
+        padding: 80,
+        duration: 1600,
+        maxZoom: 17
+      });
+    }
+
+    function setActiveButton(active) {
+      for (const button of placeButtons.querySelectorAll("button")) {
+        button.classList.toggle("is-active", button === active);
+      }
+    }
+
+    function episodesOf(scene) {
+      return [...new Set([...String(scene || "").matchAll(/第(\d+)話/g)].map((match) => Number(match[1])))]
+        .sort((a, b) => a - b);
+    }
+
+    function matchesEpisode(feature) {
+      const episodes = episodesOf(feature.properties && feature.properties.scene);
+      if (selectedEpisode === "all") return true;
+      if (selectedEpisode === "none") return episodes.length === 0;
+      return episodes.includes(selectedEpisode);
+    }
+
+    function episodeMapFilter() {
+      if (selectedEpisode === "all") return null;
+      if (selectedEpisode === "none") {
+        return ["==", ["get", "_episodes"], ""];
+      }
+      return ["in", `,${selectedEpisode},`, ["get", "_episodes"]];
+    }
+
+    function visibleFeatures() {
+      return allFeatures.filter(matchesEpisode);
+    }
+
+    function applyEpisodeFilter() {
+      const extra = episodeMapFilter();
+      for (const layerId of overlayLayerIds) {
+        if (!map.getLayer(layerId)) continue;
+        const geomFilter = layerGeomFilters[layerId];
+        map.setFilter(layerId, extra ? ["all", geomFilter, extra] : geomFilter);
+      }
+      const visible = visibleFeatures();
+      buildLegend(visible);
+      buildButtons(visible);
+      setActiveButton(null);
+      for (const button of document.querySelectorAll("#episode-buttons button")) {
+        button.classList.toggle("is-active", button.dataset.episode === String(selectedEpisode));
+      }
+      if (!visible.length) return;
+      const bounds = selectedEpisode === "all" ? overviewBounds : boundsOf(visible);
+      map.fitBounds(bounds, { padding: 48, duration: 900, maxZoom: 16 });
+    }
+
+    function buildEpisodeFilter(features) {
+      const host = document.getElementById("episode-buttons");
+      host.replaceChildren();
+      const episodeSet = new Set();
+      let hasNone = false;
+      for (const feature of features) {
+        const episodes = episodesOf(feature.properties && feature.properties.scene);
+        if (!episodes.length) hasNone = true;
+        for (const episode of episodes) episodeSet.add(episode);
+      }
+      const choices = [["all", "すべての話"]];
+      for (const episode of [...episodeSet].sort((a, b) => a - b)) {
+        choices.push([String(episode), `第${episode}話`]);
+      }
+      if (hasNone) choices.push(["none", "話数なし"]);
+      for (const [value, label] of choices) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.episode = value;
+        button.textContent = label;
+        if (value === String(selectedEpisode)) button.classList.add("is-active");
+        button.addEventListener("click", () => {
+          selectedEpisode = value === "all" || value === "none" ? value : Number(value);
+          applyEpisodeFilter();
+        });
+        host.append(button);
+      }
+    }
+
+    function displayValue(key, value) {
+      if (key === "category") return categoryLabels[value] || value;
+      return value;
+    }
+
+    function popupFields(properties) {
+      const used = new Set(["name"]);
+      const rows = [];
+      for (const key of fieldOrder) {
+        const value = properties[key];
+        if (value == null || value === "") continue;
+        rows.push([key, fieldLabels[key], value]);
+        used.add(key);
+      }
+      for (const [key, value] of Object.entries(properties)) {
+        if (key.startsWith("_") || used.has(key) || value == null || value === "") continue;
+        rows.push([key, fieldLabels[key] || key, value]);
+      }
+      return rows;
+    }
+
+    function popupContent(properties) {
+      const article = document.createElement("article");
+      article.className = "spot-popup";
+      const title = document.createElement("h2");
+      title.textContent = properties.name || "場所";
+      const list = document.createElement("dl");
+      for (const [key, label, value] of popupFields(properties)) {
+        const term = document.createElement("dt");
+        term.textContent = label;
+        const description = document.createElement("dd");
+        if (typeof value === "string" && value.startsWith("http")) {
+          const link = document.createElement("a");
+          link.href = value;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = value;
+          description.append(link);
+        } else {
+          description.textContent = displayValue(key, value);
+        }
+        list.append(term, description);
+      }
+      article.append(title, list);
+      return article;
+    }
+
+    function buildLegend(features) {
+      const list = document.getElementById("legend-items");
+      list.replaceChildren();
+      const used = new Set();
+      for (const feature of features) {
+        const category = feature.properties && feature.properties.category;
+        if (category) used.add(category);
+      }
+      for (const group of categoryGroups) {
+        if (!group.categories.some((category) => used.has(category))) continue;
+        const item = document.createElement("li");
+        const swatch = document.createElement("span");
+        swatch.className = "category-swatch";
+        swatch.style.background = group.color;
+        const label = document.createElement("span");
+        label.textContent = group.label;
+        item.append(swatch, label);
+        list.append(item);
+      }
+    }
+
+    function buildButtons(features) {
+      placeButtons.replaceChildren();
+      for (const feature of features) {
+        const { name, category } = feature.properties;
+        const button = document.createElement("button");
+        button.type = "button";
+        const nameEl = document.createElement("span");
+        nameEl.className = "place-name";
+        nameEl.textContent = name || "場所";
+        const workEl = document.createElement("span");
+        workEl.className = "place-work";
+        const swatch = document.createElement("span");
+        swatch.className = "category-swatch";
+        swatch.style.background = colorForCategory(category);
+        const workText = document.createElement("span");
+        workText.textContent = categoryLabels[category] || category || feature.geometry.type;
+        workEl.append(swatch, workText);
+        button.append(nameEl, workEl);
+        button.addEventListener("click", () => {
+          setActiveButton(button);
+          flyToFeature(feature);
+        });
+        placeButtons.append(button);
+      }
+    }
+
+    document.getElementById("reset-view").addEventListener("click", () => {
+      setActiveButton(null);
+      const visible = visibleFeatures();
+      const bounds = visible.length ? boundsOf(visible) : overviewBounds;
+      if (bounds) map.fitBounds(bounds, { padding: 48, duration: 1600 });
+    });
+
+    const dataPromise = fetch(dataUrl).then((response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      return response.json();
+    });
+
+    map.on("load", async () => {
+      let spots;
+      try {
+        spots = await dataPromise;
+      } catch (error) {
+        placeButtons.textContent = "地物ファイルを読めませんでした。";
+        console.error(error);
+        return;
+      }
+
+      const features = spots.features || [];
+      for (const feature of features) {
+        const episodes = episodesOf(feature.properties && feature.properties.scene);
+        feature.properties._episodes = episodes.length ? `,${episodes.join(",")},` : "";
+      }
+      allFeatures = features;
+      overviewBounds = boundsOf(features);
+      buildEpisodeFilter(features);
+      buildLegend(features);
+      buildButtons(features);
+      map.fitBounds(overviewBounds, { padding: 48, duration: 0 });
+
+      map.addSource("spots", { type: "geojson", data: spots });
+      map.addLayer({
+        id: "spots-fill",
+        type: "fill",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "Polygon"],
+        paint: {
+          "fill-color": colorByCategory(),
+          "fill-opacity": 0.35
+        }
+      });
+      map.addLayer({
+        id: "spots-outline",
+        type: "line",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "Polygon"],
+        paint: {
+          "line-color": colorByCategory(),
+          "line-width": 2
+        }
+      });
+      map.addLayer({
+        id: "spots-line",
+        type: "line",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "LineString"],
+        layout: {
+          "line-cap": "butt",
+          "line-join": "round"
+        },
+        paint: {
+          "line-color": colorByCategory(),
+          "line-width": 4,
+          "line-dasharray": [2, 1.5]
+        }
+      });
+      map.addLayer({
+        id: "spots-circle",
+        type: "circle",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "Point"],
+        paint: {
+          "circle-radius": [
+            "interpolate",
+            ["linear"], ["zoom"],
+            10, 3,
+            16, 12
+          ],
+          "circle-color": colorByCategory(),
+          "circle-stroke-width": 2,
+          "circle-stroke-color": "#ffffff"
+        }
+      });
+
+      const labelLayout = {
+        "text-field": ["get", "name"],
+        "text-font": ["Noto Sans Regular"],
+        "text-size": [
+          "interpolate",
+          ["linear"], ["zoom"],
+          10, 11,
+          16, 14
+        ],
+        "text-max-width": 9,
+        "text-optional": true,
+        "text-padding": 2
+      };
+      const labelPaint = {
+        "text-color": "#2c2622",
+        "text-halo-color": "rgba(255, 255, 255, 0.92)",
+        "text-halo-width": 1.6
+      };
+
+      map.addLayer({
+        id: "spots-label-point",
+        type: "symbol",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "Point"],
+        layout: {
+          ...labelLayout,
+          "text-anchor": "top",
+          "text-offset": [0, 1.05]
+        },
+        paint: labelPaint
+      });
+      map.addLayer({
+        id: "spots-label-line",
+        type: "symbol",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "LineString"],
+        layout: {
+          ...labelLayout,
+          "symbol-placement": "line",
+          "text-anchor": "center",
+          "text-max-angle": 30
+        },
+        paint: labelPaint
+      });
+      map.addLayer({
+        id: "spots-label-polygon",
+        type: "symbol",
+        source: "spots",
+        filter: ["==", ["geometry-type"], "Polygon"],
+        layout: {
+          ...labelLayout,
+          "text-anchor": "center"
+        },
+        paint: labelPaint
+      });
+
+      let activePopup = null;
+      for (const layerId of overlayLayerIds) {
+        map.on("mouseenter", layerId, () => {
+          map.getCanvas().style.cursor = "pointer";
+        });
+        map.on("mouseleave", layerId, () => {
+          map.getCanvas().style.cursor = "";
+        });
+        map.on("click", layerId, (event) => {
+          const feature = event.features && event.features[0];
+          if (!feature) return;
+          if (activePopup) activePopup.remove();
+          const lngLat = feature.geometry.type === "Point"
+            ? feature.geometry.coordinates
+            : event.lngLat;
+          activePopup = new maplibregl.Popup({ offset: 14, maxWidth: "360px" })
+            .setLngLat(lngLat)
+            .setDOMContent(popupContent(feature.properties))
+            .addTo(map);
+        });
+      }
+    });
   </script>
 </body>
 </html>

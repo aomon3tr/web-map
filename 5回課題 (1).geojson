@@ -1,0 +1,1848 @@
+{
+  "type": "FeatureCollection",
+  "name": "『上伊那ぼたん、酔へる姿は百合の花』物語の舞台（確認できた実在の地点）",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0887078,
+          35.9812258
+        ]
+      },
+      "properties": {
+        "name": "羊山公園 芝桜の丘",
+        "scene": "第1話で寮生が芝桜祭りを訪れた場所。公式サイトは物語の発端を「秩父・芝桜まつり」のベンチで寮長いぶきと出会う場面としている。第5話のEDにも映るとする巡礼記事がある。",
+        "category": "park",
+        "source": "OpenStreetMap",
+        "source_url": "https://kamiina-botan.com/",
+        "source_url_2": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "source_url_3": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/4695055444",
+        "address": "埼玉県秩父市大宮6267（芝桜の丘）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.083122,
+          35.9902119
+        ]
+      },
+      "properties": {
+        "name": "西武秩父駅",
+        "scene": "第3話で、帰省から戻ったあかねをぼたんたちが出迎える場面の舞台。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://ajin-movie.com/kamiinabotan-seitijyunrei/",
+        "osm_id": "node/503873207",
+        "operator": "西武鉄道"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0836665,
+          35.9903912
+        ]
+      },
+      "properties": {
+        "name": "西武秩父駅前温泉 祭の湯",
+        "scene": "第3話で、西武秩父駅に直結する温泉施設・フードコートとして登場する。巡礼記事では、ぼたんがカツ丼、いぶきがそばを食べる場面とされる。秩父市の公式コラボ会場にもなっている。",
+        "category": "onsen",
+        "source": "OpenStreetMap",
+        "source_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/5907862485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0841574,
+          35.9976532
+        ]
+      },
+      "properties": {
+        "name": "秩父神社",
+        "scene": "第2話で、境内の観光看板と鳥居前の交差点が描かれている（写真比較あり）。",
+        "category": "shrine",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "osm_id": "way/293866479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.084076,
+          35.996193
+        ]
+      },
+      "properties": {
+        "name": "秩父あさひや（作中の酒屋「かえでや」のモデル）",
+        "scene": "第2話で、かなでとぼたんが酒を買い、試飲する酒屋のモデル。所在は番場町8-16。",
+        "category": "sake_shop",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://ajin-movie.com/kamiinabotan-seitijyunrei/",
+        "address": "埼玉県秩父市番場町8-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.083893,
+          35.994862
+        ]
+      },
+      "properties": {
+        "name": "秩父表参道Lab.（まほろバル・ちちぶホステル）",
+        "scene": "第6話で、ぼたん・いぶき・景嵐が飲むまほろバル（1階）と、そのあと泊まるちちぶホステル（2階）が入る建物。写真比較・来店記録あり。",
+        "category": "bar_hostel",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://ajin-movie.com/kamiinabotan-seitijyunrei/",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "address": "埼玉県秩父市番場町17-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.073303,
+          35.986732
+        ]
+      },
+      "properties": {
+        "name": "押堀川水辺広場",
+        "scene": "第1話のエンディング。川の飛び石や橋、階段が描かれている（写真比較あり）。",
+        "category": "park",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "address": "埼玉県秩父市上町3-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.071701,
+          35.988457
+        ]
+      },
+      "properties": {
+        "name": "知々夫滝坂水神社",
+        "scene": "第1話のエンディング。山道を抜けて神社に至るカットがある（写真比較あり）。",
+        "category": "shrine",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "address": "埼玉県秩父市上町3-26-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0583697,
+          35.9640037
+        ]
+      },
+      "properties": {
+        "name": "浦山口駅",
+        "scene": "第6話で、橋立鍾乳洞へ向かう際に登場する（写真比較あり）。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/503886443",
+        "operator": "秩父鉄道"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0607275,
+          35.9607485
+        ]
+      },
+      "properties": {
+        "name": "橋立鍾乳洞",
+        "scene": "第6話で、ぼたん・いぶき・景嵐が訪れる鍾乳洞。洞内は撮影禁止のため、比較は入口など屋外が中心。",
+        "category": "cave",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/4680152765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0977764,
+          35.9516121
+        ]
+      },
+      "properties": {
+        "name": "武甲山",
+        "scene": "第7話の登山の舞台。秩父市のオフィシャル舞台探訪マップでは「武甲山エリア」として第7話の場面とともに掲載されている（マップ初版の「6話」表記は公式に7話へ訂正された）。",
+        "category": "mountain",
+        "source": "OpenStreetMap",
+        "source_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "source_url_2": "http://fwht8392.blog.fc2.com/blog-entry-1009.html",
+        "osm_id": "node/2723347374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.9298314,
+          35.9256646
+        ]
+      },
+      "properties": {
+        "name": "三峯神社",
+        "scene": "第4話で、寮生が雲海を見に訪れる神社。三ツ鳥居、奥宮遥拝殿、縁結びの木などが写真比較で確認されている。",
+        "category": "shrine",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "osm_id": "way/755073695",
+        "address": "埼玉県秩父市三峰298-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1124969,
+          36.0952949
+        ]
+      },
+      "properties": {
+        "name": "秩父鉄道 長瀞駅",
+        "scene": "第2話で、ぼたん・いぶき・やえかが下車する駅。ホームや駅舎のカットがある（写真比較あり）。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "osm_id": "node/503885058",
+        "operator": "秩父鉄道"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1125736,
+          36.0948896
+        ]
+      },
+      "properties": {
+        "name": "秩父菓子処 栗助 長瀞店",
+        "scene": "第2話のカットとして、長瀞駅付近の店前が写真比較で確認されている。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/7975950694"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1141043,
+          36.0948846
+        ]
+      },
+      "properties": {
+        "name": "豆の大沢屋",
+        "scene": "第2話で、岩畳通りを歩く途中に登場する。猫の看板を真似る場面がある（写真比較あり）。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/7975952094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1159019,
+          36.0945177
+        ]
+      },
+      "properties": {
+        "name": "長瀞岩畳",
+        "scene": "第2話で、ぼたん・いぶき・やえかの3人が岩の上で酒を飲み、荒川やライン下りを眺める場所。第2話のEDにも使われている。",
+        "category": "scenic",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_3": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "osm_id": "node/4498436489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.115983,
+          36.08749
+        ]
+      },
+      "properties": {
+        "name": "虎岩（県立自然の博物館前の川べり）",
+        "scene": "第2話で、岩畳から上長瀞方面へ歩いた先の岩として写真比較されている。ジオパーク秩父の公式解説では、県立自然の博物館前の駐車場から川べりへ下りた岩場とされる。地点はOSM上の博物館（アクセス）に置いている。岩そのもののノードはOSMにない。",
+        "category": "scenic",
+        "source": "OpenStreetMap（埼玉県立自然の博物館）",
+        "source_url": "https://www.chichibu-geo.com/geosite/geosite18/",
+        "source_url_2": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/1420192397",
+        "note": "ポイントは公式サイトが案内するアクセス地点（博物館）。岩場は駐車場脇の道を下った川べり。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1022489,
+          36.091176
+        ]
+      },
+      "properties": {
+        "name": "宝登山ロープウェイ 山麓駅",
+        "scene": "第12話で、ロープウェイに乗る場面の山麓側（写真比較あり）。",
+        "category": "ropeway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/14218830310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0932638,
+          36.0911245
+        ]
+      },
+      "properties": {
+        "name": "宝登山ロープウェイ 山頂駅",
+        "scene": "第12話で、ロープウェイの山頂側と、そこから歩いた展望台のカットが写真比較で確認されている。",
+        "category": "ropeway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/14218830306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4833403,
+          35.9234837
+        ]
+      },
+      "properties": {
+        "name": "時の鐘（川越）",
+        "scene": "第4話の川越散策で、街のシンボルとして登場する（場面写との比較写真あり）。",
+        "category": "landmark",
+        "source": "OpenStreetMap",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970223169.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "source_url_3": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "way/133485175"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4808048,
+          35.9250914
+        ]
+      },
+      "properties": {
+        "name": "菓子屋横丁",
+        "scene": "第4話の川越散策で背景として登場する（比較写真あり）。",
+        "category": "shopping_street",
+        "source": "OpenStreetMap",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970223169.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "osm_id": "node/6390720633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482513,
+          35.922565
+        ]
+      },
+      "properties": {
+        "name": "足湯喫茶TSUBAKIYA（椿の蔵）",
+        "scene": "第4話で足湯に浸かる場面のモデルとして、複数の写真比較記事がこの店を挙げている。",
+        "category": "cafe",
+        "source": "国土地理院 住所検索（幸町3番。3-2の号まではヒットせず）",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970223169.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "source_url_3": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "address": "埼玉県川越市幸町3-2 椿の蔵1階"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4827623,
+          35.9232332
+        ]
+      },
+      "properties": {
+        "name": "陶舗やまわ",
+        "scene": "第4話の川越散策で登場する（比較写真あり）。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970218079.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "osm_id": "node/1486010257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4831507,
+          35.9225945
+        ]
+      },
+      "properties": {
+        "name": "りそなコエドテラス",
+        "scene": "第4話の川越散策で登場する（比較写真あり）。",
+        "category": "commercial",
+        "source": "OpenStreetMap",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970218079.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "osm_id": "way/133485228"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4820149,
+          35.9231985
+        ]
+      },
+      "properties": {
+        "name": "長喜院",
+        "scene": "第4話で、門前通りや山門が描かれている（比較写真あり）。",
+        "category": "temple",
+        "source": "OpenStreetMap",
+        "source_url": "https://ameblo.jp/tokorozawa-towars/entry-12970218079.html",
+        "source_url_2": "https://note.com/milklesia/n/ne7ab4c40089d",
+        "osm_id": "way/682103592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7205979,
+          35.7206988
+        ]
+      },
+      "properties": {
+        "name": "豊島区立 雑司が谷旧宣教師館（旧マッケーレブ邸）",
+        "scene": "ぼたんたちが暮らす学生寮の外観・玄関・階段・食堂などのモデル。OP・第1話から繰り返し登場する（写真比較多数）。作中の寮の所在地は秩父に設定され、建物のモデルは東京、という整理が巡礼記事にある。秩父市のスタンプラリーでは聖地のSPポイントに指定された。",
+        "category": "historic_building",
+        "source": "OpenStreetMap",
+        "source_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "source_url_2": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_3": "https://www.city.toshima.lg.jp/bunka/bunka/shiryokan/kyusenkyoshikan/index.html",
+        "osm_id": "way/266064299",
+        "address": "東京都豊島区雑司が谷1-25-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7032158,
+          35.6481206
+        ]
+      },
+      "properties": {
+        "name": "代官山駅",
+        "scene": "第2話で、ぼたんといぶきが降り立つ駅前（中央口付近）が写真比較で確認されている。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/142545264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7028307,
+          35.6492257
+        ]
+      },
+      "properties": {
+        "name": "代官山アドレス",
+        "scene": "第2話で、ぼたんといぶきが服のショップを探す場面の舞台（2階モールなど。写真比較あり）。",
+        "category": "commercial",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/141610361",
+        "address": "東京都渋谷区代官山町17-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69983,
+          35.6492601
+        ]
+      },
+      "properties": {
+        "name": "代官山 T-SITE（蔦屋書店）",
+        "scene": "第12話で、かなでと景嵐が本を選び、建物内のバーで飲む場面の舞台（写真比較あり）。",
+        "category": "bookstore",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/59075788"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6995016,
+          35.6930689
+        ]
+      },
+      "properties": {
+        "name": "新宿 思い出横丁",
+        "scene": "第3話で、かなで・やえか・あかねが飲む場所として登場する（写真比較あり）。",
+        "category": "shopping_street",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/4154282189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7084087,
+          35.7312289
+        ]
+      },
+      "properties": {
+        "name": "池袋駅",
+        "scene": "第5話のエンディングに、池袋駅（巡礼記事では東口・西武線改札付近）が描かれている。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/6071824782"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7063041,
+          35.7291999
+        ]
+      },
+      "properties": {
+        "name": "豊島区立 西池袋公園",
+        "scene": "第10話のエンディングのカットとして写真比較されている。",
+        "category": "park",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "relation/16214146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8117891,
+          35.7095709
+        ]
+      },
+      "properties": {
+        "name": "おしなり橋",
+        "scene": "第7話で、ぼたんといぶきが北十間川沿いのベンチなどで過ごす場面の舞台（写真比較あり）。",
+        "category": "bridge",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "source_url_3": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "way/158806771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8119363,
+          35.7101609
+        ]
+      },
+      "properties": {
+        "name": "コニカミノルタプラネタリウム天空",
+        "scene": "第7話で、ぼたんといぶきが訪れるプラネタリウム。東京スカイツリータウン・イーストヤード側の建物としてOSMに登録されている。",
+        "category": "planetarium",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "source_url_3": "https://ajin-movie.com/kamiinabotan-seitijyunrei/",
+        "osm_id": "way/362351417",
+        "address": "東京都墨田区押上1-1-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.81531,
+          35.7023032
+        ]
+      },
+      "properties": {
+        "name": "黄金湯",
+        "scene": "第8話で、ぼたんたちが訪れる銭湯。湯上がりにビールを飲む場面がある（写真比較あり）。",
+        "category": "sento",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "osm_id": "node/6463446290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7029291,
+          35.6716529
+        ]
+      },
+      "properties": {
+        "name": "原宿駅 竹下口",
+        "scene": "第8話のカットとして写真比較されている。",
+        "category": "railway_station_exit",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/542472441"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7049064,
+          35.6712569
+        ]
+      },
+      "properties": {
+        "name": "マリオンクレープ 原宿竹下通り店",
+        "scene": "第8話で、クレープを食べる場面の舞台（写真比較あり）。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "node/4701499191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7050161,
+          35.6710646
+        ]
+      },
+      "properties": {
+        "name": "サンタモニカクレープ 原宿明治通り店",
+        "scene": "第8話のカットとして写真比較されている。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "node/13564310348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7059808,
+          35.6686962
+        ]
+      },
+      "properties": {
+        "name": "東急プラザ表参道「オモカド」",
+        "scene": "第8話で、神宮前交差点付近の外観カットとして写真比較されている。",
+        "category": "commercial",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "way/139043543"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7046937,
+          35.6683054
+        ]
+      },
+      "properties": {
+        "name": "東急プラザ原宿「ハラカド」",
+        "scene": "第8話で、神宮前交差点付近の外観カットとして写真比較されている。",
+        "category": "commercial",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "way/1073294162"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7089044,
+          35.6672123
+        ]
+      },
+      "properties": {
+        "name": "表参道ヒルズ",
+        "scene": "第8話で、坂を上って入館する場面などが写真比較で確認されている。",
+        "category": "commercial",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "way/139070534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7642442,
+          35.7003968
+        ]
+      },
+      "properties": {
+        "name": "御茶ノ水駅",
+        "scene": "第8話で、御茶ノ水橋口前の交差点などが写真比較で確認されている。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/1815436264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7635725,
+          35.7001967
+        ]
+      },
+      "properties": {
+        "name": "お茶の水橋",
+        "scene": "第8話のカットとして写真比較されている。",
+        "category": "bridge",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/375670605"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.767029,
+          35.699551
+        ]
+      },
+      "properties": {
+        "name": "BAR野澤",
+        "scene": "第8話で、ぼたんと景嵐が訪れるバー。外観などの写真比較あり。",
+        "category": "bar",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "address": "東京都千代田区外神田2-1-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.716141,
+          35.566257
+        ]
+      },
+      "properties": {
+        "name": "蒲田カフェ",
+        "scene": "第8話で、あかねとやえかたちが待ち合わせする店（写真比較・来店記録あり）。",
+        "category": "cafe",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "address": "東京都大田区西蒲田5-14-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0966138,
+          35.8095706
+        ]
+      },
+      "properties": {
+        "name": "奥多摩駅",
+        "scene": "第8話で、奥多摩を訪れる場面の駅前カットが写真比較されている。",
+        "category": "railway_station",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/1546254910"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0969785,
+          35.8076832
+        ]
+      },
+      "properties": {
+        "name": "奥氷川神社",
+        "scene": "第8話で、奥多摩の清流付近のカットとして神社周辺が写真比較されている。",
+        "category": "shrine",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/9990384124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.968506,
+          35.862957
+        ]
+      },
+      "properties": {
+        "name": "SALONE（柏）",
+        "scene": "第2話で、ぼたんといぶきが入る店。所在は柏市旭町1-4-7（写真比較あり）。",
+        "category": "shop_bar",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "address": "千葉県柏市旭町1-4-7 TAKUビル1F"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.975052,
+          35.859028
+        ]
+      },
+      "properties": {
+        "name": "SHISHA-CAFE 煙舞",
+        "scene": "巡礼記事では、シーシャカフェの場面のモデルとされる。店内は作中と少し異なる、との記録がある。",
+        "category": "cafe",
+        "source": "国土地理院 住所検索",
+        "source_url": "https://www.motsu-tanbou.com/entry/pilgrimage-kamiina-botan",
+        "source_url_2": "https://ajin-movie.com/kamiinabotan-seitijyunrei/",
+        "address": "千葉県柏市柏3-3-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.102036,
+          35.10675
+        ]
+      },
+      "properties": {
+        "name": "横渚海岸",
+        "scene": "第3話で、ぼたんといぶきの温泉旅行の海岸として巡礼記事が挙げる。精密なカット位置の特定は難しい、とする記録もある。地点は国土地理院の「鴨川市横渚」の位置。",
+        "category": "coast",
+        "source": "国土地理院 住所検索（大字・横渚）",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "note": "大字単位の位置。ピンポイントの岩や砂浜までは特定していない。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.1401481,
+          35.1233695
+        ]
+      },
+      "properties": {
+        "name": "道の港まるたけ",
+        "scene": "第3話で、ぼたんがソフトクリームを食べる場所として写真比較されている。",
+        "category": "shop",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/8531301218",
+        "address": "千葉県鴨川市浜荻1008-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.095718,
+          35.07708
+        ]
+      },
+      "properties": {
+        "name": "房総鴨川温泉 是空",
+        "scene": "第3話で、ぼたんといぶきが入る貸切露天風呂のモデルとされる（巡礼記事は「水天の湯」と記す）。地点は国土地理院の「鴨川市太海浜」（住所は太海浜24-1）。",
+        "category": "onsen",
+        "source": "国土地理院 住所検索（太海浜。24-1の号まではヒットせず）",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "address": "千葉県鴨川市太海浜24-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.825317,
+          35.500008
+        ]
+      },
+      "properties": {
+        "name": "ハッピードリンクショップ 小明見3号店付近",
+        "scene": "第5話で、かなでといぶきがドライブの途中に立ち寄る自販機の場所として巡礼記事が挙げる。地点は国土地理院の「富士吉田市小明見2-12」（記事は2-12付近とする）。",
+        "category": "vending",
+        "source": "国土地理院 住所検索（小明見2-12）",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "address": "山梨県富士吉田市小明見2-12付近"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.188079,
+          36.1043203
+        ]
+      },
+      "properties": {
+        "name": "車山肩",
+        "scene": "第5話で、かなでといぶきがドライブする霧ヶ峰高原（ビーナスライン周辺）の地点として巡礼記事が挙げる。",
+        "category": "scenic",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "node/5331408861"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.1124969,
+            36.0952949
+          ],
+          [
+            139.1129873,
+            36.0947101
+          ],
+          [
+            139.1132376,
+            36.0946397
+          ],
+          [
+            139.1134447,
+            36.0946173
+          ],
+          [
+            139.1137744,
+            36.0946784
+          ],
+          [
+            139.1141935,
+            36.0947793
+          ],
+          [
+            139.1148671,
+            36.0948752
+          ],
+          [
+            139.1159019,
+            36.0945177
+          ]
+        ]
+      },
+      "properties": {
+        "name": "長瀞駅から岩畳への通り（岩だたみ通り）",
+        "scene": "第2話で、長瀞駅から岩畳通りを抜けて岩畳へ向かう道のり。座標はOSMの長瀞駅・岩だたみ通り・長瀞岩畳。",
+        "category": "walking_route",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "source_url_2": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "node/503885058,way/122602406,node/4498436489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.1022489,
+            36.091176
+          ],
+          [
+            139.1021039,
+            36.0911732
+          ],
+          [
+            139.0983196,
+            36.0911174
+          ],
+          [
+            139.095392,
+            36.0911223
+          ],
+          [
+            139.0934303,
+            36.0911258
+          ],
+          [
+            139.0932638,
+            36.0911245
+          ]
+        ]
+      },
+      "properties": {
+        "name": "宝登山ロープウェイ",
+        "scene": "第12話で寮のメンバーが乗るロープウェイの路線（山麓駅〜山頂駅）。",
+        "category": "ropeway",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "osm_id": "way/243365108"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.7030175,
+            35.6716048
+          ],
+          [
+            139.7031173,
+            35.6715841
+          ],
+          [
+            139.7037984,
+            35.6714398
+          ],
+          [
+            139.7041269,
+            35.6713723
+          ],
+          [
+            139.7048171,
+            35.6712286
+          ],
+          [
+            139.7048451,
+            35.6712188
+          ],
+          [
+            139.7048737,
+            35.6712073
+          ],
+          [
+            139.7051792,
+            35.6710349
+          ],
+          [
+            139.7053001,
+            35.67097
+          ],
+          [
+            139.7059529,
+            35.6706305
+          ],
+          [
+            139.706002,
+            35.6706058
+          ],
+          [
+            139.706145,
+            35.6705312
+          ],
+          [
+            139.7063422,
+            35.6704283
+          ],
+          [
+            139.7066465,
+            35.6702426
+          ],
+          [
+            139.7067047,
+            35.6702084
+          ]
+        ]
+      },
+      "properties": {
+        "name": "竹下通り",
+        "scene": "第8話で、原宿・竹下通りを歩く場面の通り。マリオンクレープもこの通り沿いにある。",
+        "category": "shopping_street",
+        "source": "OpenStreetMap",
+        "source_url": "https://furaba-animeseichi.blog.jp/archives/cat_431097.html",
+        "source_url_2": "https://deep-adultweet.blog.jp/archives/29886520.html",
+        "osm_id": "way/26604007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0896135,
+              35.9845261
+            ],
+            [
+              139.0896765,
+              35.9847746
+            ],
+            [
+              139.089875,
+              35.9855342
+            ],
+            [
+              139.0899943,
+              35.9860117
+            ],
+            [
+              139.0900762,
+              35.9864848
+            ],
+            [
+              139.0900922,
+              35.9867507
+            ],
+            [
+              139.0900534,
+              35.9869156
+            ],
+            [
+              139.0900158,
+              35.9870307
+            ],
+            [
+              139.0899447,
+              35.987098
+            ],
+            [
+              139.0897221,
+              35.9871924
+            ],
+            [
+              139.089761,
+              35.9872607
+            ],
+            [
+              139.0899038,
+              35.9875011
+            ],
+            [
+              139.0901184,
+              35.9877876
+            ],
+            [
+              139.0902485,
+              35.9880502
+            ],
+            [
+              139.0905288,
+              35.9882585
+            ],
+            [
+              139.0910002,
+              35.9885021
+            ],
+            [
+              139.0909526,
+              35.9888293
+            ],
+            [
+              139.0908936,
+              35.9889704
+            ],
+            [
+              139.0908252,
+              35.9890583
+            ],
+            [
+              139.0907246,
+              35.9890593
+            ],
+            [
+              139.0906602,
+              35.9891331
+            ],
+            [
+              139.0906575,
+              35.9892134
+            ],
+            [
+              139.0906991,
+              35.9892601
+            ],
+            [
+              139.0908077,
+              35.9893784
+            ],
+            [
+              139.0908484,
+              35.9894492
+            ],
+            [
+              139.0908875,
+              35.9895254
+            ],
+            [
+              139.0911279,
+              35.9896266
+            ],
+            [
+              139.091539,
+              35.9897953
+            ],
+            [
+              139.0917274,
+              35.9898707
+            ],
+            [
+              139.0919919,
+              35.9900153
+            ],
+            [
+              139.0921871,
+              35.9901011
+            ],
+            [
+              139.0922863,
+              35.9901499
+            ],
+            [
+              139.0924003,
+              35.9901982
+            ],
+            [
+              139.0925753,
+              35.9902535
+            ],
+            [
+              139.0928398,
+              35.9903086
+            ],
+            [
+              139.0930477,
+              35.9903618
+            ],
+            [
+              139.0931523,
+              35.9904198
+            ],
+            [
+              139.0932321,
+              35.9904811
+            ],
+            [
+              139.0933287,
+              35.9905999
+            ],
+            [
+              139.0933672,
+              35.9907527
+            ],
+            [
+              139.093323,
+              35.9908558
+            ],
+            [
+              139.0932385,
+              35.9909491
+            ],
+            [
+              139.0931909,
+              35.9909784
+            ],
+            [
+              139.0930695,
+              35.9910532
+            ],
+            [
+              139.0930252,
+              35.9911118
+            ],
+            [
+              139.0930132,
+              35.9911965
+            ],
+            [
+              139.0928774,
+              35.991225
+            ],
+            [
+              139.0927084,
+              35.9912662
+            ],
+            [
+              139.0922806,
+              35.9913823
+            ],
+            [
+              139.0919051,
+              35.9915017
+            ],
+            [
+              139.0912726,
+              35.9917297
+            ],
+            [
+              139.0908272,
+              35.9918931
+            ],
+            [
+              139.0906676,
+              35.9918974
+            ],
+            [
+              139.0903008,
+              35.9916886
+            ],
+            [
+              139.0902123,
+              35.9915974
+            ],
+            [
+              139.0901519,
+              35.9915952
+            ],
+            [
+              139.0900661,
+              35.9915095
+            ],
+            [
+              139.0902056,
+              35.9914488
+            ],
+            [
+              139.0900983,
+              35.9912556
+            ],
+            [
+              139.0899655,
+              35.9909833
+            ],
+            [
+              139.0895739,
+              35.9903799
+            ],
+            [
+              139.0892869,
+              35.9900587
+            ],
+            [
+              139.0890817,
+              35.9897625
+            ],
+            [
+              139.0888953,
+              35.9894164
+            ],
+            [
+              139.0886365,
+              35.9890279
+            ],
+            [
+              139.0885319,
+              35.9888912
+            ],
+            [
+              139.0885244,
+              35.9887346
+            ],
+            [
+              139.0885332,
+              35.9886954
+            ],
+            [
+              139.0885379,
+              35.9885758
+            ],
+            [
+              139.0885133,
+              35.9885763
+            ],
+            [
+              139.0885,
+              35.988566
+            ],
+            [
+              139.0884836,
+              35.9885558
+            ],
+            [
+              139.08855,
+              35.9884642
+            ],
+            [
+              139.0885594,
+              35.9883166
+            ],
+            [
+              139.088399,
+              35.9880624
+            ],
+            [
+              139.0884337,
+              35.9879682
+            ],
+            [
+              139.0884244,
+              35.9878163
+            ],
+            [
+              139.0882353,
+              35.9876285
+            ],
+            [
+              139.0880019,
+              35.9871381
+            ],
+            [
+              139.0876049,
+              35.9865716
+            ],
+            [
+              139.087098,
+              35.9857621
+            ],
+            [
+              139.0869076,
+              35.9855125
+            ],
+            [
+              139.0867044,
+              35.9851267
+            ],
+            [
+              139.0866378,
+              35.9848668
+            ],
+            [
+              139.0866212,
+              35.9848022
+            ],
+            [
+              139.0866199,
+              35.9839612
+            ],
+            [
+              139.0867111,
+              35.9834859
+            ],
+            [
+              139.0868103,
+              35.982774
+            ],
+            [
+              139.0866601,
+              35.9822118
+            ],
+            [
+              139.0863731,
+              35.9814696
+            ],
+            [
+              139.0859102,
+              35.9796894
+            ],
+            [
+              139.0858877,
+              35.9796029
+            ],
+            [
+              139.0867741,
+              35.9791243
+            ],
+            [
+              139.0872113,
+              35.9790831
+            ],
+            [
+              139.0878363,
+              35.9791113
+            ],
+            [
+              139.0882735,
+              35.9792828
+            ],
+            [
+              139.0888106,
+              35.9796545
+            ],
+            [
+              139.0890279,
+              35.9797836
+            ],
+            [
+              139.0897427,
+              35.9807072
+            ],
+            [
+              139.0901155,
+              35.9811847
+            ],
+            [
+              139.0899894,
+              35.9820746
+            ],
+            [
+              139.0900431,
+              35.9826562
+            ],
+            [
+              139.0898627,
+              35.9834056
+            ],
+            [
+              139.0898573,
+              35.9835477
+            ],
+            [
+              139.0899324,
+              35.9836812
+            ],
+            [
+              139.0899284,
+              35.9837713
+            ],
+            [
+              139.0898922,
+              35.9838527
+            ],
+            [
+              139.0898962,
+              35.9838961
+            ],
+            [
+              139.0898412,
+              35.9839894
+            ],
+            [
+              139.0897219,
+              35.9844224
+            ],
+            [
+              139.0896723,
+              35.9844843
+            ],
+            [
+              139.0896135,
+              35.9845261
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "羊山公園（敷地）",
+        "scene": "第1話の芝桜祭りの会場がある公園の敷地。芝桜の丘は園内の南側。",
+        "category": "park_grounds",
+        "source": "OpenStreetMap",
+        "source_url": "https://kamiina-botan.com/",
+        "source_url_2": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "osm_id": "way/475809878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0837965,
+              35.9986206
+            ],
+            [
+              139.0837632,
+              35.9985611
+            ],
+            [
+              139.0837292,
+              35.9984816
+            ],
+            [
+              139.083673,
+              35.9983042
+            ],
+            [
+              139.0836538,
+              35.9982177
+            ],
+            [
+              139.0836464,
+              35.9981632
+            ],
+            [
+              139.0835942,
+              35.9973552
+            ],
+            [
+              139.0835867,
+              35.9972079
+            ],
+            [
+              139.0835693,
+              35.9970138
+            ],
+            [
+              139.0835435,
+              35.9969233
+            ],
+            [
+              139.0839983,
+              35.9966907
+            ],
+            [
+              139.0840503,
+              35.9966515
+            ],
+            [
+              139.0841547,
+              35.9966239
+            ],
+            [
+              139.0845438,
+              35.9969615
+            ],
+            [
+              139.0846266,
+              35.9970337
+            ],
+            [
+              139.084698,
+              35.9971196
+            ],
+            [
+              139.0847616,
+              35.9972125
+            ],
+            [
+              139.0848018,
+              35.9972785
+            ],
+            [
+              139.0848388,
+              35.997362
+            ],
+            [
+              139.0849219,
+              35.9978021
+            ],
+            [
+              139.0849568,
+              35.9979868
+            ],
+            [
+              139.0846177,
+              35.9981833
+            ],
+            [
+              139.0844039,
+              35.9984262
+            ],
+            [
+              139.0841629,
+              35.9985162
+            ],
+            [
+              139.0838429,
+              35.9986336
+            ],
+            [
+              139.0837965,
+              35.9986206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "秩父神社（境内）",
+        "scene": "第2話で看板や鳥居前が登場する神社の境内。",
+        "category": "shrine_grounds",
+        "source": "OpenStreetMap",
+        "source_url": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "way/293866479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.7206285,
+              35.7207942
+            ],
+            [
+              139.7205004,
+              35.720751
+            ],
+            [
+              139.7205482,
+              35.7206575
+            ],
+            [
+              139.7205782,
+              35.7206676
+            ],
+            [
+              139.7205825,
+              35.7206592
+            ],
+            [
+              139.7206358,
+              35.7206772
+            ],
+            [
+              139.7206322,
+              35.7206842
+            ],
+            [
+              139.720677,
+              35.7206993
+            ],
+            [
+              139.7206285,
+              35.7207942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "雑司が谷旧宣教師館（敷地）",
+        "scene": "学生寮のモデルとなった洋館の敷地。",
+        "category": "building_grounds",
+        "source": "OpenStreetMap",
+        "source_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+        "source_url_2": "https://habusan.hatenablog.jp/entry/2026/03/29/223407",
+        "osm_id": "way/266064299"
+      }
+    }
+  ]
+}
